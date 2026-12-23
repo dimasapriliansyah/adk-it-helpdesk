@@ -7,6 +7,9 @@ and illustration only.
 
 Tested with `google-adk` 2.17.1. ADK 2.x needs Python 3.11 or later; this guide uses 3.12.
 
+**Ready to test the app?** Follow [DEMO_SCENARIOS.md](DEMO_SCENARIOS.md) (in Bahasa Indonesia):
+each scenario has a prompt to copy and the result to expect.
+
 ## What's inside
 
 ```
@@ -14,6 +17,8 @@ adk-it-helpdesk/
 ├── .python-version        # 3.12, read by pyenv and uv
 ├── pyproject.toml         # uv project, dependency: google-adk
 ├── README.md
+├── DEMO_SCENARIOS.md      # step-by-step guide to test the app
+├── postman/               # Postman collection for the ADK API
 ├── langfuse/              # optional: local Langfuse in Docker
 ├── scripts/
 │   └── offline_demo.py    # runs the agents with a fake model (no API key)
